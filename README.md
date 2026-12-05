@@ -13,7 +13,7 @@
   <!-- TVA Status Badges -->
   <img src="https://img.shields.io/badge/TIMELINE-SACRED-2d6a4f?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/STATUS-VARIANT-1b4332?style=for-the-badge&logo=github&logoColor=52b788" />
-  <img src="https://img.shields.io/badge/RELATIVITY-ACTIVE-0d1117?style=for-the-badge&logo=spacex&logoColor=52b788" />
+  <img src="https://img.shields.io/badge/RELATIVITY-ACTIVE-143628?style=for-the-badge&logo=spacex&logoColor=52b788" />
 
 </div>
 
